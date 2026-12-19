@@ -1,0 +1,15 @@
+NetBCE 2.0 licensing scope
+
+The original sequence package includes the MIT License. Its copyright
+notice and full terms are preserved in sequence/LICENSE.txt.
+
+The structure package did not include a separate license. No additional
+license for its files is granted by this release. Please contact
+the rights holders to confirm terms before redistribution.
+
+For original NetBCE Help text and original explanatory illustrations,
+see docs/DOCUMENTATION_LICENSE.txt. Screenshots, imported figures,
+example data and third-party materials retain their respective terms.
+
+See THIRD_PARTY_NOTICES.md for component and attribution details.
+This notice does not apply the sequence package license to the whole tree.

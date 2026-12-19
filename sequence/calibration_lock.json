@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_THREE_SEED_ENSEMBLE",
+  "selections": {
+    "20260915": {
+      "checkpoint": "step000335.pt",
+      "checkpoint_sha256": "847f04b784cd3f82851bb829fd5b19a6175486effccbb4b5883a0a076ac8a81d"
+    },
+    "20260916": {
+      "checkpoint": "step000670.pt",
+      "checkpoint_sha256": "01e1b01d4ae6b9132a104c9b608c2d03503d6d3473c7b81c1636d3fe87b57969"
+    },
+    "20260917": {
+      "checkpoint": "step000670.pt",
+      "checkpoint_sha256": "52eabf14aebeeb3d9578bcb1b09fdb130059512f5c61ec3b494ec950dec4bf49"
+    }
+  }
+}

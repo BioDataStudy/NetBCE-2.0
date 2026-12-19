@@ -1,0 +1,4 @@
+﻿"job_id","task","input_index","input_name","chain","display_lengths","covering_position","scan_step","candidate_id","start","end","length","sequence","score","tier","group_id","grouped_windows","support_band","length_scope","band_applicable"
+"NETBCE-Example-Structure-Multichain","Structure","1","Bovine beta-lactoglobulin · 1BEB","A","12|15|16","","1","BCE01","126","137","12","PEVDDEALEKFD","0.962177038192749","High","REG001","20","High","","true"
+"NETBCE-Example-Structure-Multichain","Structure","1","Bovine beta-lactoglobulin · 1BEB","A","12|15|16","","1","BCE02","44","55","12","EELKPTPEGDLE","0.9564356803894043","High","REG002","47","High","","true"
+"NETBCE-Example-Structure-Multichain","Structure","1","Bovine beta-lactoglobulin · 1BEB","A","12|15|16","","1","BCE03","74","85","12","EKTKIPAVFKID","0.935599148273468","High","REG003","19","High","","true"

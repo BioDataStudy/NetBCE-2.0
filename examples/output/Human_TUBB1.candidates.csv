@@ -1,0 +1,2 @@
+﻿"job_id","task","input_index","input_name","chain","display_lengths","covering_position","scan_step","candidate_id","start","end","length","sequence","score","tier","group_id","grouped_windows","support_band","length_scope","band_applicable","training_reference_band","reference_p90","reference_p95"
+"NETBCE-Example-Human-TUBB1-PSMA-Batch","Sequence","1","Human TUBB1","","15","","1","BCE001","18","32","15","QLERISVYYNEAYGR","0.7890463251345459","High","BCE001","1","High","","true","High","0.7276680438992003","0.7824539760881745"

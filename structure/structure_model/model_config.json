@@ -1,0 +1,72 @@
+{
+  "name": "NetBCE2 frozen SaProt650M region classifier v1",
+  "snapshot_policy": "Original accepted frozen650M heads retained; bounded tuning not promoted",
+  "backbone": {
+    "model": "SaProt_650M_AF2",
+    "frozen_layers": 33,
+    "hidden": 1280,
+    "revision": "d9b9ad00ef61c0990e611b2b43f2231c7de24b38",
+    "files": {
+      "config.json": {
+        "sha256": "927bf8961c93e0667cecb6f928aa7077e1a7f55c8483ae58173f155261f1c3b3",
+        "bytes": 647
+      },
+      "pytorch_model.bin": {
+        "sha256": "513c39088804b74309d961174d5fc7aeabfb9b79d2814cdc7e465d4fe4b9f216",
+        "bytes": 2606517773
+      },
+      "special_tokens_map.json": {
+        "sha256": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+        "bytes": 125
+      },
+      "tokenizer_config.json": {
+        "sha256": "bfd8a81f4215e59174634eec71eea99aa1841d8692bdf5c60e9ecaa12904fde8",
+        "bytes": 40
+      },
+      "vocab.txt": {
+        "sha256": "d4289b3ff55d50b1aa33a3141ec344fc2a69cb3dca43aeefe9fccfee371ffd28",
+        "bytes": 1354
+      }
+    }
+  },
+  "heads": [
+    {
+      "seed": 20261018,
+      "file": "heads/head_s20261018.pt",
+      "sha256": "cf324812923499b7babf6a77a6763ac3c74a5a8f978ec02307b9ac92e5d7bfe4",
+      "original_checkpoint": "SaProt_650M_AF2_s20261018_lr0.001_best.pt"
+    },
+    {
+      "seed": 20261019,
+      "file": "heads/head_s20261019.pt",
+      "sha256": "9b5810c659a2687f6386ee7f32412f9194c50f622efa24cca9317d7f7dbdd1e5",
+      "original_checkpoint": "SaProt_650M_AF2_s20261019_lr0.001_best.pt"
+    },
+    {
+      "seed": 20261020,
+      "file": "heads/head_s20261020.pt",
+      "sha256": "b5bd777210ef9dd30af386b40544ef1834048243ec4e940b912df2ecb2e4e0f0",
+      "original_checkpoint": "SaProt_650M_AF2_s20261020_lr0.001_best.pt"
+    }
+  ],
+  "target_length_supported": [
+    5,
+    23
+  ],
+  "ensemble": "arithmetic mean of three head scores",
+  "head_training_weight": "inverse train region count per source protein, normalized train mean1",
+  "selection": "validation AP; fixed first seed; all original members locked before development evaluation",
+  "score_calibrated": false,
+  "evaluation_pool": "historical development 4530; no external test claim",
+  "official_weights_relative": "offline_backbone/SaProt_650M_AF2",
+  "lightweight_bundle_excludes": [
+    "offline_backbone"
+  ],
+  "websiteRelease": "netbce-2222-training-refs-20261216.2",
+  "websitePolicyFile": "website_policy.json",
+  "websiteWindowLengths": [
+    12,
+    15,
+    16
+  ]
+}

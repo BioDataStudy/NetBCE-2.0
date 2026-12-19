@@ -1,0 +1,31 @@
+{
+  "version": "netbce-2222-training-refs-20261216.2",
+  "websitePolicySha256": "0288f6fd025c5d83106596feeb1d1e6712ecf557f03908c34988c14960077e9e",
+  "modelVersion": "NetBCE2/frozen-SaProt650M/original-three-heads/v1",
+  "sourceModelConfigSha256": "a9faf9fa0613be834cfcf5b6eac0b928380469ead1fa83351e287b8521361626",
+  "packagedModelConfigSha256": "f23fd4f057f0834c91723df1b2723aa97ebf1b66a3e28722bc2c3a0eddbaf4c4",
+  "windowLengths": [
+    12,
+    15,
+    16
+  ],
+  "stride": 1,
+  "bands": {
+    "version": "structure_provisional_20261029_v1",
+    "candidate": 0.8989915450414022,
+    "medium": 0.8989915450414022,
+    "high": 0.9336560964584351,
+    "provisional": true
+  },
+  "probabilityCalibrated": false,
+  "cutoffComparison": ">=",
+  "groupBy": "chain",
+  "nonOverlappingOnly": true,
+  "ranking": [
+    "score desc",
+    "length desc",
+    "start asc",
+    "end asc"
+  ],
+  "coordinates": "one-based inclusive output"
+}
